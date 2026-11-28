@@ -17,14 +17,14 @@
     "DATA.md": "240390af2879e40d685dca5c25ed5282d5648419f30c38811f69634b6e332c4e",
     "data_manifest.json": "c77337cc68fd7068ef254845ef77193f73768c371287bbab5afd14161cb43350",
     "environment.yml": "c009569b15eae08b159d67fc96f4dcdc2e508aa11f947575d3a795adbd034e9f",
+    "figures/architecture.png": "6980dfde8f7e19a9e4cf626e123aa0f136cbbd6a43655d048489426791b06e3b",
     "licenses/affiliation-MIT.txt": "1c1e65cc000814a7169243bf483284d60f36cb1eb4560168b54dabaf1e02e2d8",
     "licenses/CfC-Apache-2.0.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     "provenance/configuration_changes.json": "5a2fd22a078725db1d19f56a2b2c818cadc34fdacae28b0284ada6eee89fc77d",
     "provenance/source_manifest.json": "24f5dd7c7b4124fad838b7d5d4bced75a7803143ee5800f669082a0544649843",
-    "README.md": "f98fdf220d7c874c4ae64a9558e52a3e7ae27821b77a3cfdea7b78870b6b25b2",
+    "README.md": "82b904e85cafccd3a5c08a6968129ce5784c14e8f500286fce31eee76674bc78",
     "reference_results.json": "537c377d6b07951d05b39cfefea735b120077fbf634c7e9ffd4c20ad6225a608",
-    "RELEASE_CHECKLIST.md": "2efcda592db2e2e00aca3771cd0abf7b6f677ded7b09e02a3a09208571acf234",
-    "reproduce.py": "7982f219aba74f35c51f30b50678f51d26dd737b8d2692e372f2739453c096b2",
+    "reproduce.py": "a005b20772a64f40c97b3c2f1c8e6e41f95122c0678e61f33c4372231ad321c7",
     "requirements.txt": "1ef609d58a06d1e5557204a0152f64bd8e8b527cf93d87ddaf26636a7f459515",
     "src/cfcdino/__init__.py": "53a8fee6479cf4a157315d551d9e07d237d93e77785b6d01d6da0078e68dd1e4",
     "src/cfcdino/anomaly_detector.py": "ac1511d9b611ea406887f0a372b2c4653d1ae68cee2f81b7a2c766f79679ce58",
@@ -47,6 +47,6 @@
     "src/training.py": "30a5f90750084fb6d9b0e4a9a3bb4fa1dffa045a3b83333f573cbbc4a39e696f",
     "tests/test_package.py": "decb7a05cbc07dec911313c115798df33b0c5b58e46bc16de9a754462fb2bf81",
     "tests/test_runtime.py": "70dfa621352c91a32d73b442e2d291bee45f07a87eb56cc4617e5999cdd1a9ae",
-    "THIRD_PARTY_NOTICES.md": "07fb2e0495e04a4b498b9954be2bda6fe022af19b9204a6270ebad0380a25ffe"
+    "THIRD_PARTY_NOTICES.md": "102f305a7fb7465b949380a660fa0557ead20c540180a2687e66f064603891b6"
   }
 }

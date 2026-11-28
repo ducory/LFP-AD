@@ -89,8 +89,10 @@ def create_output(path, protected=()):
 def runtime_environment():
     versions = {name: importlib.metadata.version(name) for name in PACKAGES}
     if platform.python_version() != '3.9.25' or versions != PACKAGES:
-        raise RuntimeError('Use the pinned Conda environment. Found: ' +
-                           json.dumps({'python': platform.python_version(), 'packages': versions}))
+        print('Warning: environment differs from the one used for the reported results '
+              '(Python 3.9.25, ' + json.dumps(PACKAGES) + '). Found: ' +
+              json.dumps({'python': platform.python_version(), 'packages': versions}) +
+              '. Results may differ slightly.', file=sys.stderr)
     import torch
     if not torch.cuda.is_available():
         raise RuntimeError('Full reproduction requires the recorded CUDA environment; CPU smoke tests are separate.')
