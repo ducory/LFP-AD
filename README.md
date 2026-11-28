@@ -98,4 +98,6 @@ The CfC and affiliation-metrics licenses are included in [licenses/](licenses/).
 
 ## License
 
-[TO BE DECIDED]
+The code and model checkpoints are released under the [MIT License](LICENSE).
+Third-party components keep their own licenses; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
